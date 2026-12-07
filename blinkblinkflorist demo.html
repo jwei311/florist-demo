@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f4ee">
+<title>Blink Blink Florist — Flowers for little and lovely moments</title>
+<meta name="description" content="Thoughtfully arranged flowers, bridal bouquets and event florals by Blink Blink Florist, Penang.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#f8f4ee;--paper:#fffdfa;--pink:#e8c5c8;--rose:#c995a5;
+  --lavender:#c9c1dc;--sage:#a9b6a0;--ink:#302b2a;--muted:#827875;
+  --line:#e8dfd8;--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.announcement{background:#302b2a;color:#fff9f5;text-align:center;padding:9px 16px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:10;background:rgba(248,244,238,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,149,165,.2)}
+.nav{max-width:1180px;margin:auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:190px}.brand-mark{width:38px;height:38px;border:1px solid var(--rose);border-radius:50%;display:grid;place-items:center;color:var(--rose);font-family:var(--serif);font-size:22px;font-style:italic}
+.brand-name{font-family:var(--serif);font-size:22px;line-height:1}.brand-sub{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#625956}.navlinks a:hover{color:var(--rose)}
+.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--rose);color:white;padding:12px 20px;border-radius:2px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;transition:.2s;border:1px solid var(--rose);cursor:pointer}
+.nav-cta:hover,.button:hover{background:#b77f90;border-color:#b77f90;transform:translateY(-1px)}.menu-toggle{display:none;background:none;border:0;font-size:23px;color:var(--ink)}
+.hero{max-width:1180px;margin:0 auto;padding:48px 28px 66px;display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:center;min-height:570px}
+.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:600}
+h1,h2,h3,p{margin-top:0}h1{font:500 clamp(52px,6.2vw,84px)/.94 var(--serif);letter-spacing:-.035em;margin:22px 0}
+h1 em,h2 em{font-weight:400;color:var(--rose)}.hero-copy{max-width:420px;color:var(--muted);font-size:13px;line-height:1.9;margin-bottom:28px}
+.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.text-link{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--rose);padding-bottom:5px}
+.hero-note{margin-top:42px;display:flex;align-items:center;gap:12px;color:var(--muted);font:italic 16px var(--serif)}.hero-note:before{content:"";width:35px;height:1px;background:var(--rose)}
+.hero-visual{position:relative;padding:0 22px 25px 0}.hero-image{height:470px;width:100%;object-fit:cover;display:block;border-radius:48% 48% 2px 2px}
+.image-tag{position:absolute;bottom:0;left:0;background:var(--paper);padding:17px 22px;box-shadow:0 8px 30px #6d55551a}.image-tag strong{display:block;font:italic 21px var(--serif);font-weight:400}.image-tag span{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.floating-stamp{position:absolute;right:0;top:34px;width:92px;height:92px;border-radius:50%;background:var(--lavender);display:grid;place-items:center;text-align:center;color:#51495e;font:italic 16px/1.05 var(--serif);transform:rotate(9deg);border:5px solid var(--ivory)}
+.section{padding:78px 28px}.section-inner{max-width:1124px;margin:auto}.section-head{text-align:center;max-width:600px;margin:0 auto 38px}.section-head h2{font:500 clamp(38px,4vw,54px)/1.05 var(--serif);margin:12px 0}.section-head p{color:var(--muted);font-size:12px}
+.categories{background:var(--paper)}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.category-card{position:relative;overflow:hidden;min-height:280px;background:#eee}.category-card img{width:100%;height:280px;object-fit:cover;display:block;transition:transform .6s}.category-card:hover img{transform:scale(1.045)}.category-label{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,253,250,.94);padding:13px 15px}.category-label span{font:500 22px var(--serif)}.category-label small{display:block;color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.catalogue{background:var(--ivory)}.catalogue-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.catalogue-top h2{font:500 48px/1 var(--serif);margin:8px 0 0}.catalogue-top p{color:var(--muted);font-size:11px;max-width:330px;margin:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 18px}.filter{border:1px solid var(--line);background:transparent;padding:9px 15px;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:pointer}.filter.active,.filter:hover{background:var(--ink);border-color:var(--ink);color:white}
+.search-wrap{max-width:320px;margin-left:auto}.search-wrap input{width:100%;background:var(--paper);border:1px solid var(--line);padding:12px 14px;outline:none;font-size:11px}.search-wrap input:focus{border-color:var(--rose)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 18px}.product-card{min-width:0}.product-photo{position:relative;overflow:hidden;background:#eee}.product-photo img{width:100%;height:330px;display:block;object-fit:cover;transition:transform .6s}.product-card:hover img{transform:scale(1.04)}.product-tag{position:absolute;top:12px;left:12px;background:var(--paper);padding:6px 10px;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.product-info{padding:13px 2px 0;display:flex;justify-content:space-between;gap:12px}.product-info h3{font:500 24px/1.05 var(--serif);margin:0 0 5px}.product-info p{font-size:10px;color:var(--muted);margin:0}.enquire{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#a66f80;white-space:nowrap;border-bottom:1px solid var(--pink);align-self:start;padding:4px 0}
+.empty{display:none;text-align:center;color:var(--muted);padding:45px}
+.story{background:#eee8e1}.story-layout{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.story-photo{width:100%;height:470px;object-fit:cover}.story-copy h2{font:500 clamp(42px,4vw,58px)/.98 var(--serif);margin:14px 0 20px}.story-copy p{font-size:12px;line-height:2;color:#746965;max-width:470px}.signature{font:italic 25px var(--serif);color:var(--rose);margin-top:25px}
+.services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:var(--paper);text-align:center;padding:32px 24px}.service-icon{font:32px var(--serif);color:var(--rose)}.service h3{font:500 24px var(--serif);margin:10px 0 5px}.service p{font-size:10px;color:var(--muted);margin:0}
+.contact{background:#d9d0df;text-align:center;padding:78px 24px}.contact h2{font:500 clamp(42px,5vw,62px)/1 var(--serif);margin:12px auto 16px;max-width:650px}.contact p{color:#655d69;font-size:12px;max-width:450px;margin:0 auto 25px}.contact .button{background:var(--ink);border-color:var(--ink)}
+footer{background:#302b2a;color:#f8f4ee;padding:48px 28px 22px}.footer-inner{max-width:1124px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}.footer-brand{font:italic 32px var(--serif)}footer p,footer a{color:#c8bfba;font-size:10px}footer h4{font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:#e8c5c8;margin:5px 0 14px}.footer-bottom{max-width:1124px;margin:35px auto 0;border-top:1px solid #ffffff22;padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#9e9590;font-size:9px}
+@media(max-width:800px){.nav{padding:12px 18px}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:var(--ivory);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu-toggle{display:block}.hero{grid-template-columns:1fr;gap:35px;padding:48px 22px}.hero-visual{max-width:600px;margin:auto;width:100%}.hero-image{height:420px}.hero-copy{max-width:550px}.category-grid{grid-template-columns:repeat(2,1fr)}.category-card,.category-card img{min-height:230px;height:230px}.catalogue-top{display:block}.catalogue-top p{margin-top:12px}.product-grid{grid-template-columns:repeat(2,1fr)}.product-photo img{height:270px}.story-layout{grid-template-columns:1fr;gap:32px}.story-photo{height:360px}.footer-inner{grid-template-columns:1fr 1fr}.footer-inner>div:first-child{grid-column:1/-1}}
+@media(max-width:520px){.announcement{font-size:8px}.hero{padding-top:36px}.hero-image{height:360px}.floating-stamp{width:76px;height:76px;font-size:13px}.section{padding:58px 18px}.category-grid{gap:10px}.category-card,.category-card img{height:195px;min-height:195px}.category-label{left:7px;right:7px;bottom:7px;padding:9px}.category-label span{font-size:19px}.product-grid{gap:22px 12px}.product-photo img{height:220px}.product-info{display:block}.enquire{display:inline-block;margin-top:8px}.service-grid{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr;gap:24px}.footer-inner>div:first-child{grid-column:auto}.footer-bottom{display:block;line-height:2}}
+</style>
+</head>
+<body>
+<div class="announcement">Thoughtfully made florals · Penang · Message us to enquire</div>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#home" aria-label="Blink Blink Florist home">
+      <span class="brand-mark">b.</span><span><span class="brand-name">blink blink</span><span class="brand-sub">florist · penang</span></span>
+    </a>
+    <div class="navlinks" id="navlinks">
+      <a href="#flowers">Flowers</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/60127217991" target="_blank" rel="noopener">WhatsApp us ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Flowers, thoughtfully arranged in Penang</div>
+    <h1>Little things,<br><em>beautifully</em><br>bloomed.</h1>
+    <p class="hero-copy">From everyday gestures to once-in-a-lifetime celebrations, let flowers make the moment feel a little more special.</p>
+    <div class="hero-actions"><a class="button" href="#flowers">Explore our flowers ↗</a><a class="text-link" href="#story">A little about us</a></div>
+    <div class="hero-note">Made with love, just for you.</div>
+  </div>
+  <div class="hero-visual">
+    <img class="hero-image" src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=85" alt="Soft pastel floral arrangement">
+    <div class="floating-stamp">a little<br>flower<br>magic ✿</div>
+    <div class="image-tag"><strong>For every little moment</strong><span>Fresh blooms · Personal touch</span></div>
+  </div>
+</section>
+
+<section class="section categories" id="collections">
+  <div class="section-inner">
+    <div class="section-head"><div class="eyebrow">A collection for every occasion</div><h2>Find your <em>kind of flowers.</em></h2><p>Little surprises, meaningful celebrations and beautiful days worth remembering.</p></div>
+    <div class="category-grid">
+      <a class="category-card" href="#flowers" data-jump="bouquets"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486a634?auto=format&fit=crop&w=700&q=85" alt="Pastel hand bouquet"><div class="category-label"><small>01 · Everyday blooms</small><span>Hand bouquets</span></div></a>
+      <a class="category-card" href="#flowers" data-jump="bridal"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85" alt="Bridal bouquet"><div class="category-label"><small>02 · The big day</small><span>Bridal florals</span></div></a>
+      <a class="category-card" href="#flowers" data-jump="events"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=700&q=85" alt="Wedding table floral styling"><div class="category-label"><small>03 · Gather beautifully</small><span>Events & table décor</span></div></a>
+      <a class="category-card" href="#flowers" data-jump="soap"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=700&q=85" alt="Decorative flowers"><div class="category-label"><small>04 · Keepsake blooms</small><span>Soap flowers</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section catalogue" id="flowers">
+  <div class="section-inner">
+    <div class="catalogue-top"><div><div class="eyebrow">Made with love, just for you</div><h2>Explore our <em>flowers.</em></h2></div><p>Browse a little inspiration, then message us to check availability or request a custom arrangement.</p></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="all">All flowers</button>
+      <button class="filter" data-filter="bouquets">Bouquets</button>
+      <button class="filter" data-filter="bridal">Bridal</button>
+      <button class="filter" data-filter="events">Events</button>
+      <button class="filter" data-filter="soap">Soap flowers</button>
+    </div>
+    <div class="search-wrap"><input id="search" type="search" placeholder="Search the collection..." aria-label="Search flowers"></div>
+    <div class="product-grid" id="productGrid">
+      <article class="product-card" data-category="bouquets" data-name="Pastel daydream hand bouquet">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486a634?auto=format&fit=crop&w=900&q=85" alt="Pastel daydream bouquet"><span class="product-tag">Best loved</span></div>
+        <div class="product-info"><div><h3>Pastel Daydream</h3><p>Soft blooms in a dreamy palette</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27m%20interested%20in%20the%20Pastel%20Daydream%20bouquet.">Enquire ↗</a></div>
+      </article>
+      <article class="product-card" data-category="bouquets" data-name="Blush garden hand bouquet">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85" alt="Blush garden bouquet"></div>
+        <div class="product-info"><div><h3>Blush Garden</h3><p>Romantic pinks and delicate textures</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27m%20interested%20in%20the%20Blush%20Garden%20bouquet.">Enquire ↗</a></div>
+      </article>
+      <article class="product-card" data-category="bridal" data-name="The bridal edit wedding bouquet">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85" alt="Elegant bridal bouquet"><span class="product-tag">Wedding</span></div>
+        <div class="product-info"><div><h3>The Bridal Edit</h3><p>For your once-in-a-lifetime moment</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27d%20like%20to%20enquire%20about%20bridal%20flowers.">Enquire ↗</a></div>
+      </article>
+      <article class="product-card" data-category="events" data-name="Gathered table styling event decor">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" alt="Floral table styling"></div>
+        <div class="product-info"><div><h3>Gathered Together</h3><p>Table florals for lovely gatherings</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27d%20like%20to%20enquire%20about%20event%20floral%20styling.">Enquire ↗</a></div>
+      </article>
+      <article class="product-card" data-category="events" data-name="A little celebration event decor">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" alt="Celebration floral decoration"><span class="product-tag">Events</span></div>
+        <div class="product-info"><div><h3>A Little Celebration</h3><p>Thoughtful details for special days</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27d%20like%20to%20enquire%20about%20event%20decoration.">Enquire ↗</a></div>
+      </article>
+      <article class="product-card" data-category="soap" data-name="Everlasting keepsake soap flowers">
+        <div class="product-photo"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900&q=85" alt="Keepsake floral arrangement"><span class="product-tag">Keepsake</span></div>
+        <div class="product-info"><div><h3>Everlasting Keepsake</h3><p>A little beauty that stays</p></div><a class="enquire" href="https://wa.me/60127217991?text=Hi%20Blink%20Blink%2C%20I%27d%20like%20to%20enquire%20about%20soap%20flowers.">Enquire ↗</a></div>
+      </article>
+    </div>
+    <div class="empty" id="empty">No matching arrangements found. Try another search.</div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="section-inner story-layout">
+    <img class="story-photo" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1100&q=85" alt="Florist arranging fresh flowers">
+    <div class="story-copy"><div class="eyebrow">A little about Blink Blink</div><h2>Flowers that make a moment <em>feel like yours.</em></h2><p>At Blink Blink Florist, we believe flowers have a lovely way of saying what words sometimes cannot. From a simple bouquet to the floral details of a wedding or celebration, each arrangement is created with care and a personal touch.</p><p>Tell us the feeling, the colours or the occasion. We'll help bring your floral idea to life.</p><div class="signature">With love, Blink Blink ✿</div></div>
+  </div>
+</section>
+
+<section class="section services">
+  <div class="section-inner">
+    <div class="section-head"><div class="eyebrow">The little things matter</div><h2>Thoughtful flowers, <em>every step.</em></h2></div>
+    <div class="service-grid">
+      <div class="service"><div class="service-icon">✿</div><h3>Made with care</h3><p>Personal floral arrangements for meaningful moments.</p></div>
+      <div class="service"><div class="service-icon">♡</div><h3>For your occasions</h3><p>From everyday bouquets to weddings and event styling.</p></div>
+      <div class="service"><div class="service-icon">☏</div><h3>Personal enquiries</h3><p>Chat with us about your ideas, colours and custom requests.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">Let's make something lovely</div>
+  <h2>Have a little something <em>in mind?</em></h2>
+  <p>Tell us what you're celebrating, who it's for, or simply the flowers you love. We'd be happy to help.</p>
+  <a class="button" href="https://wa.me/60127217991" target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><div class="footer-brand">blink blink florist.</div><p>Flowers for every little moment.<br>Thoughtfully arranged with love in Penang.</p></div>
+    <div><h4>Say hello</h4><p>Penang, Malaysia</p><p><a href="https://wa.me/60127217991">WhatsApp: 012-721 7991</a></p><p><a href="https://www.instagram.com/blinkblink_florist/" target="_blank" rel="noopener">Instagram: @blinkblink_florist</a></p></div>
+    <div><h4>Find your way</h4><p><a href="#flowers">Flowers & collections</a></p><p><a href="#story">Our story</a></p><p><a href="#contact">Contact & enquiries</a></p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Blink Blink Florist · Demo website</span><span>Made with a little love ✿</span></div>
+</footer>
+
+<script>
+const filters=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.product-card')], search=document.getElementById('search'), empty=document.getElementById('empty');
+let active='all';
+function update(){
+ const q=search.value.trim().toLowerCase();let shown=0;
+ cards.forEach(card=>{const ok=(active==='all'||card.dataset.category===active)&&card.dataset.name.includes(q);card.style.display=ok?'':'none';if(ok)shown++;});
+ empty.style.display=shown?'none':'block';
+}
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.classList.remove('active'));btn.classList.add('active');active=btn.dataset.filter;update();}));
+search.addEventListener('input',update);
+document.querySelectorAll('[data-jump]').forEach(link=>link.addEventListener('click',()=>{active=link.dataset.jump;filters.forEach(b=>b.classList.toggle('active',b.dataset.filter===active));update();}));
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
